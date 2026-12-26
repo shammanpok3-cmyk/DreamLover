@@ -1,7 +1,7 @@
 -- daydreamer.lua
 -- f8 to open menu idk how to open on phone i gotta add a button for that
 return {
- name="daydreamer ui", author="gpt 6.1 sol & hori", version="1.13",
+ name="DreamerLove", author="Dreamer", version="beta",
  init=function(self, api)
   local Players=game:GetService("Players")
   local Tween=game:GetService("TweenService")
