@@ -284,12 +284,15 @@ function DreamerLove.new(options: {[string]: any}?)
     end
 
     if UserInputService.TouchEnabled then
-        local mobileButton = buttonObject(gui, self.Theme, "DL", UDim2.fromOffset(48, 48))
+        -- Persistent touch toggle, centered along the top edge of the screen.
+        local mobileButton = buttonObject(gui, self.Theme, "DREAMERLOVE", UDim2.fromOffset(116, 36))
         mobileButton.Name = "MobileMenuButton"
-        mobileButton.AnchorPoint = Vector2.new(1, 1)
-        mobileButton.Position = UDim2.new(1, -16, 1, -18)
-        mobileButton.TextSize = 14
-        corner(mobileButton, 24)
+        mobileButton.AnchorPoint = Vector2.new(0.5, 0)
+        mobileButton.Position = UDim2.new(0.5, 0, 0, 10)
+        mobileButton.TextSize = 11
+        mobileButton.ZIndex = 100
+        corner(mobileButton, 18)
+        stroke(mobileButton, self.Theme.Accent, 0.25)
         mobileButton.MouseButton1Click:Connect(function() self:SetVisible(not self.Visible) end)
         self.MobileButton = mobileButton
     end
